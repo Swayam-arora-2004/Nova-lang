@@ -1,0 +1,4 @@
+create main() -> int {
+    echo "Hello, Nova!";
+    yield 0;
+}
